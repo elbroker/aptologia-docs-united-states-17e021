@@ -1,0 +1,12 @@
+# 10 3-Bedroom Homes for Rent in ZIP 95969 (Paradise area)
+
+> 3-Bedroom Homes for Rent in ZIP 95969 (Paradise area): 10 listings, from $1,700. Median $2,335/mo. Prices in USD per month. Figures from active listings,…
+
+## Key findings
+
+1. What is the median rent of 3-bedroom homes for rent in ZIP 95969 (Paradise area)? There are 10 3-bedroom homes for rent in ZIP 95969 (Paradise area) today. The median rent is $2,335 per month; 8 in 10 are between $1,700 and $2,954. Per sq ft: $1.51.
+2. How many 3-bedroom homes for rent in ZIP 95969 (Paradise area) are there? 10 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/paradise-ca/95969/3-bedrooms](https://www.aptologia.com/us/rent/paradise-ca/95969/3-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
